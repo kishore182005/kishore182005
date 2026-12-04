@@ -58,7 +58,7 @@ React.js • Node.js • MongoDB • JWT
 
 <div align="center">
 
-<a href="YOUR_PROJECT_REPOSITORY_LINK">
+<a href="https://github.com/kishore182005/Ai-FakeNews-Detections-platform">
 <img src="https://img.shields.io/badge/View_Project-00C2FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -93,7 +93,7 @@ MERN Stack • Machine Learning • REST API
 
 <div align="center">
 
-<a href="YOUR_PROJECT_REPOSITORY_LINK">
+<a href="https://github.com/kishore182005/DengueShield-Ai-powered-Risk-Prediction-Platform">
 <img src="https://img.shields.io/badge/View_Project-00C2FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
@@ -132,7 +132,7 @@ Node.js • Express.js • MongoDB • React.js
 
 <div align="center">
 
-<a href="YOUR_PROJECT_REPOSITORY_LINK">
+<a href="https://github.com/kishore182005/Smart-Campus-Navigation-Platform">
 <img src="https://img.shields.io/badge/View_Project-00C2FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
