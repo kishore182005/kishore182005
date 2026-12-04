@@ -12,7 +12,8 @@
 
 </div>
 
-##About Me
+## 👨‍💻 About Me
+
 I am a passionate Software Developer pursuing a Bachelor of Engineering in Electronics and Communication Engineering at Karpagam College of Engineering, Coimbatore. I have a strong interest in Full Stack Development, Artificial Intelligence, and building innovative web applications. With knowledge of Java, JavaScript, React.js, Node.js, Express.js, MongoDB, and MySQL, I enjoy developing practical solutions, improving my problem-solving skills, and exploring emerging technologies to build impactful software applications. Solved 100+ coding problems on LeetCode
   📫 Email: Kishore11005@gmail.com
 
