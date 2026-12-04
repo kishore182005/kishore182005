@@ -175,9 +175,12 @@ Always exploring new technologies and building projects to improve my developmen
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=kishore182005&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishore182005&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=kishore182005&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=kishore182005&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
 
 <br>
 
