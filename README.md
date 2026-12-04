@@ -60,67 +60,124 @@ Database & Tools
 
 </div>
 
-🚀 Projects That Define My Work
+🚀 ENGINEERING PORTFOLIO
 
-I believe the best way to demonstrate technical knowledge is through projects.
+Three different problems. Three software solutions. One goal: building technology that makes a difference.
 
-📰 01. AI Fake News Detection Platform
+<table>
+<tr>
+<td width="50%" valign="top">
 
+<h3>01 / AI FAKE NEWS DETECTION</h3>
 
+<b>News Credibility Analysis Platform</b>
 
-A full-stack application designed to classify news content and help users identify potentially misleading information.
+A full-stack platform designed to help users analyze news content and identify potentially misleading information.
 
-Key Features
+<b>CORE CAPABILITIES</b>
 
-News classification workflow
+News analysis workflow
 
-User authentication with JWT
+JWT authentication
+
+Classification result interface
+
+REST API integration
+
+<b>ENGINEERING STACK</b>
+
+React.js · Node.js · Express.js · MongoDB · JWT
+
+<a href="https://github.com/kishore182005/Ai-FakeNews-Detections-platform">EXPLORE SOURCE CODE →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02 / DENGUESHIELD</h3>
+
+<b>Public Health Surveillance Platform</b>
+
+A community-driven dengue monitoring platform connecting citizen reports with health officer inspection workflows.
+
+<b>CORE CAPABILITIES</b>
+
+Mosquito breeding spot reporting
+
+Geographic hotspot visualization
+
+Role-based access
+
+Risk monitoring dashboard
+
+<b>ENGINEERING STACK</b>
+
+React.js · Node.js · Express.js · MongoDB
+
+<a href="https://github.com/kishore182005/DengueShield-Ai-powered-Risk-Prediction-Platform">EXPLORE SOURCE CODE →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 / SMART CAMPUS NAVIGATION</h3>
+
+<b>Intelligent Campus Wayfinding System</b>
+
+A campus navigation solution designed to help students and visitors locate buildings, classrooms, laboratories and facilities.
+
+<b>CORE CAPABILITIES</b>
+
+Interactive campus maps
+
+Indoor navigation
+
+Shortest-path algorithms
+
+Multi-building support
+
+Virtual campus tours (planned)
+
+<b>ENGINEERING STACK</b>
+
+React.js · Node.js · Express.js · MongoDB
+
+<a href="https://github.com/kishore182005/Smart-Campus-Navigation-Platform">EXPLORE SOURCE CODE →</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 / NEXT INNOVATION</h3>
+
+<b>Always Building Something New</b>
+
+Exploring software architecture, backend engineering, intelligent systems and practical problem-solving.
+
+<b>MY DEVELOPMENT APPROACH</b>
+
+Identify a real problem
+
+Design the solution
+
+Build the application
+
+Test and improve
+
+Deploy and maintain
+
+<b>FOCUS</b>
+
+Java · Full Stack · DSA · System Design
+
+</td>
+</tr>
+</table>
 
 Responsive React interface
 
 REST API integration
 
 Technologies: React.js · Node.js · Express.js · MongoDB · JWT
-
-🦟 02. DengueShield – Dengue Risk Monitoring Platform
-
-
-
-A healthcare-focused platform designed to support dengue surveillance through mosquito breeding spot reporting and risk monitoring.
-
-Key Features
-
-Mosquito breeding spot reporting
-
-Citizen and health officer roles
-
-Dengue risk monitoring dashboard
-
-Geographic hotspot visualization
-
-Technologies: React.js · Node.js · Express.js · MongoDB
-
-Future enhancement: Machine learning-based dengue risk prediction.
-
-🏫 03. Smart Campus Navigation Platform
-
-
-
-A campus navigation concept designed to help students, staff, and visitors locate buildings, laboratories, classrooms, and other facilities.
-
-Planned Features
-
-Interactive campus maps
-
-Indoor navigation
-
-Shortest-path routing
-
-Multi-building navigation
-
-360° virtual campus tours
-
-Technologies: React.js · Node.js · Express.js · MongoDB
 
 🧠 Problem Solving
 
