@@ -1,254 +1,226 @@
-👋 Hi, I'm Kishore S
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:00C2FF&height=180&section=header&text=KISHORE%20S&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Building%20Solutions%2C%20Not%20Just%20Writing%20Code&descSize=16&descAlignY=60" width="100%"/>
+# Kishore S
 
-💻 Software Developer | Full Stack Developer | Problem Solver
+### 💻 Software Developer | Full Stack Developer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=650&lines=Java+%26+JavaScript+Developer;Full+Stack+Web+Developer;Turning+Ideas+Into+Real+Projects;Solving+Problems+One+Line+At+A+Time" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Java+%7C+JavaScript+Developer;Building+Real+World+Projects;Problem+Solver+%7C+Tech+Enthusiast" />
 
-<br/>
-
-I turn everyday problems into practical digital solutions.
-
-
-
-
+<p>
+  <b>Passionate about developing scalable applications and exploring new technologies.</b>
+</p>
 
 </div>
 
-🧑‍💻 About Me
+## 👨‍💻 About Me
 
-I'm a Software Developer and Electronics & Communication Engineering student at Karpagam College of Engineering, Coimbatore.
+I am a passionate Software Developer pursuing a Bachelor of Engineering in Electronics and Communication Engineering at Karpagam College of Engineering, Coimbatore. I have a strong interest in Full Stack Development, Artificial Intelligence, and building innovative web applications. With knowledge of Java, JavaScript, React.js, Node.js, Express.js, MongoDB, and MySQL, I enjoy developing practical solutions, improving my problem-solving skills, and exploring emerging technologies to build impactful software applications. Solved 100+ coding problems on LeetCode
+  📫 Email: Kishore11005@gmail.com
 
-I enjoy building web applications that solve real-world problems, exploring new technologies, and continuously improving my programming skills.
-
-🎓 B.E. Electronics and Communication Engineering
-
-💻 Interested in Full Stack Development and Java Programming
-
-🚀 Building practical projects using modern web technologies
-
-🧩 Solved 100+ problems on LeetCode
-
-🌱 Currently improving my DSA and software development skills
-
-🤝 Interested in learning, collaborating, and building impactful products
-
-My philosophy: Don't just learn technology. Use it to solve something meaningful.
-
-⚡ My Technical Arsenal
+## 🛠️ Tech Stack
 
 <div align="center">
 
-Programming Languages
-
-<img src="https://skillicons.dev/icons?i=java,js,python,c,cpp" />
-
-Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap,tailwind" />
-
-Backend Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring" />
-
-Database & Tools
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,git,github,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=java,js,html,css,react,tailwind,nodejs,express,mongodb,mysql,git,github,vscode" />
 
 </div>
 
-🚀 ENGINEERING PORTFOLIO
 
-Three different problems. Three software solutions. One goal: building technology that makes a difference.
+## 🚀 Featured Projects
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
-<h3>01 / AI FAKE NEWS DETECTION</h3>
+<h3 align="center">📰 AI Fake News Detection</h3>
 
-<b>News Credibility Analysis Platform</b>
+<div align="center">
+<img src="https://img.shields.io/badge/AI-ML-blue?style=flat-square"/>
+<img src="https://img.shields.io/badge/MERN-Stack-green?style=flat-square"/>
+</div>
 
-A full-stack platform designed to help users analyze news content and identify potentially misleading information.
+<br>
 
-<b>CORE CAPABILITIES</b>
+<p>
+A full-stack platform that analyzes and classifies news articles as genuine or fake using AI/ML techniques.
+</p>
 
-News analysis workflow
+**Features**
+- AI-based fake news detection
+- Secure JWT authentication
+- Responsive user interface
+- RESTful API integration
 
-JWT authentication
+**Tech Stack**
 
-Classification result interface
+React.js • Node.js • MongoDB • JWT
 
-REST API integration
+<div align="center">
 
-<b>ENGINEERING STACK</b>
+<a href="https://github.com/kishore182005/Ai-FakeNews-Detections-platform">
+<img src="https://img.shields.io/badge/View_Project-00C2FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-React.js · Node.js · Express.js · MongoDB · JWT
-
-<a href="https://github.com/kishore182005/Ai-FakeNews-Detections-platform">EXPLORE SOURCE CODE →</a>
+</div>
 
 </td>
+
 <td width="50%" valign="top">
 
-<h3>02 / DENGUESHIELD</h3>
+<h3 align="center">🦟 Dengue Shield</h3>
 
-<b>Public Health Surveillance Platform</b>
+<div align="center">
+<img src="https://img.shields.io/badge/AI-Powered-purple?style=flat-square"/>
+<img src="https://img.shields.io/badge/Healthcare-Innovation-red?style=flat-square"/>
+</div>
 
-A community-driven dengue monitoring platform connecting citizen reports with health officer inspection workflows.
+<br>
 
-<b>CORE CAPABILITIES</b>
+<p>
+An AI-powered dengue surveillance platform for mosquito breeding spot reporting and hotspot risk prediction.
+</p>
 
-Mosquito breeding spot reporting
+**Features**
+- Dengue hotspot risk prediction
+- Citizen and health officer roles
+- Real-time reporting
+- Analytics dashboard with maps
 
-Geographic hotspot visualization
+**Tech Stack**
 
-Role-based access
+MERN Stack • Machine Learning • REST API
 
-Risk monitoring dashboard
+<div align="center">
 
-<b>ENGINEERING STACK</b>
+<a href="https://github.com/kishore182005/DengueShield-Ai-powered-Risk-Prediction-Platform">
+<img src="https://img.shields.io/badge/View_Project-00C2FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-React.js · Node.js · Express.js · MongoDB
-
-<a href="https://github.com/kishore182005/DengueShield-Ai-powered-Risk-Prediction-Platform">EXPLORE SOURCE CODE →</a>
+</div>
 
 </td>
+
 </tr>
+
 <tr>
+
 <td width="50%" valign="top">
 
-<h3>03 / SMART CAMPUS NAVIGATION</h3>
+<h3 align="center">🏫 Smart Campus Navigation</h3>
 
-<b>Intelligent Campus Wayfinding System</b>
+<div align="center">
+<img src="https://img.shields.io/badge/Smart_Campus-blue?style=flat-square"/>
+<img src="https://img.shields.io/badge/360°-Virtual_Tour-green?style=flat-square"/>
+</div>
 
-A campus navigation solution designed to help students and visitors locate buildings, classrooms, laboratories and facilities.
+<br>
 
-<b>CORE CAPABILITIES</b>
+<p>
+A multi-college campus navigation platform with interactive maps, shortest-path indoor routing, and 360° virtual tours.
+</p>
 
-Interactive campus maps
+**Features**
+- Interactive 2D campus maps
+- Shortest-path indoor routing
+- 360° virtual campus tour
+- Multi-college platform
 
-Indoor navigation
+**Tech Stack**
 
-Shortest-path algorithms
+Node.js • Express.js • MongoDB • React.js
 
-Multi-building support
+<div align="center">
 
-Virtual campus tours (planned)
+<a href="https://github.com/kishore182005/Smart-Campus-Navigation-Platform">
+<img src="https://img.shields.io/badge/View_Project-00C2FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<b>ENGINEERING STACK</b>
-
-React.js · Node.js · Express.js · MongoDB
-
-<a href="https://github.com/kishore182005/Smart-Campus-Navigation-Platform">EXPLORE SOURCE CODE →</a>
+</div>
 
 </td>
+
 <td width="50%" valign="top">
 
-<h3>04 / NEXT INNOVATION</h3>
+<h3 align="center">💡 More Projects Coming Soon</h3>
 
-<b>Always Building Something New</b>
+<div align="center">
 
-Exploring software architecture, backend engineering, intelligent systems and practical problem-solving.
+<img src="https://img.shields.io/badge/Continuous-Learning-orange?style=flat-square"/>
 
-<b>MY DEVELOPMENT APPROACH</b>
+<br><br>
 
-Identify a real problem
+Always exploring new technologies and building projects to improve my development skills.
 
-Design the solution
+<br><br>
 
-Build the application
+🚀 Learn • Build • Innovate
 
-Test and improve
-
-Deploy and maintain
-
-<b>FOCUS</b>
-
-Java · Full Stack · DSA · System Design
+</div>
 
 </td>
+
 </tr>
 </table>
 
-Responsive React interface
+## 🏆 Achievements
 
-REST API integration
+- 🧩 Solved 100+ coding problems on LeetCode
+- ☕ Java Programming Certification
+- 🌐 Full Stack Web Development Certification
+- 🍃 MongoDB Basics Certification
+- 📚 NPTEL Certification
 
-Technologies: React.js · Node.js · Express.js · MongoDB · JWT
+## 📊 GitHub Statistics
 
-🧠 Problem Solving
+<div align="center">
 
-I believe problem-solving is one of the most important skills for a developer.
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=kishore182005&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishore182005&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br>
+
+<img width="80%" src="https://streak-stats.demolab.com?user=kishore182005&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+## 💻 Coding Profiles
 
 <div align="center">
 
 <a href="https://leetcode.com/u/kishore182005/">
-
-<img src="https://img.shields.io/badge/LeetCode-100%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
-<br/><br/>
-
-Practice. Analyze. Optimize. Repeat.
+<a href="YOUR_HACKERRANK_PROFILE_LINK">
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
 
 </div>
 
-🏆 Certifications & Achievements
-
-☕ Java Programming Certification
-
-🌐 Full Stack Web Development Certification
-
-🍃 MongoDB Basics Certification
-
-📚 NPTEL Certification
-
-🧩 100+ LeetCode Problems Solved
-
-📊 GitHub Performance
+## 🌐 Connect With Me
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=kishore182005&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<a href="https://github.com/kishore182005">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishore182005&layout=compact&theme=tokyonight&hide_border=true"/>
+<a href="https://www.linkedin.com/in/kishore-s-b38332361">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+</a>
 
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=kishore182005&theme=tokyonight&hide_border=true"/>
+<a href="mailto:Kishore11005@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </div>
 
-🎯 Beyond Coding
-
-🔍 Exploring new technologies and development tools
-
-🛠️ Turning ideas into working applications
-
-🧩 Practicing Data Structures and Algorithms
-
-📖 Learning through building and experimentation
-
-🤝 Let's Connect
+---
 
 <div align="center">
 
-Have an idea? Let's build something meaningful.
+### ✨ Keep Learning | Keep Building | Keep Growing ✨
 
-<a href="mailto:Kishore11005@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/> </a>
-
-<a href="https://www.linkedin.com/in/kishore-s-b38332361"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a>
-
-<a href="https://github.com/kishore182005"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
-
-<br/><br/>
-
-"Dream. Develop. Deploy. Repeat."
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:0F2027&height=120&section=footer" width="100%"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,100:00C2FF&height=100&section=footer"/>
